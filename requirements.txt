@@ -1,0 +1,13 @@
+# Entorno para el estudio de "Mathematics of Machine Learning"
+
+# --- Core de Jupyter ---
+notebook==7.4.5
+
+# --- Librerías Científicas y de Datos ---
+numpy==2.3.2
+pandas==2.3.2
+scikit-learn==1.7.1
+
+# --- Librerías de Visualización ---
+matplotlib==3.10.5
+seaborn==0.13.2
